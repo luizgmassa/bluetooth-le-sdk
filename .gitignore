@@ -1,34 +1,93 @@
-# Gradle files
+# ------------------------------
+# Gradle
+# ------------------------------
 .gradle/
 build/
+**/build/
 
-# Local configuration file (sdk path, etc)
+# Local Gradle config
 local.properties
 
-# Log/OS Files
+# Gradle wrapper (keep jar & properties)
+!gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.properties
+
+# ------------------------------
+# Android Studio / IntelliJ
+# ------------------------------
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Android Studio cache files
+.cxx/
+.externalNativeBuild/
+
+# Navigation editor temp files
+.navigation/
+
+# Captures
+captures/
+
+# ------------------------------
+# OS files
+# ------------------------------
+.DS_Store
+Thumbs.db
+
+# ------------------------------
+# Logs
+# ------------------------------
 *.log
 
-# Android Studio generated files and folders
-captures/
-.externalNativeBuild/
-.cxx/
-*.aab
-*.apk
-output-metadata.json
+# ------------------------------
+# Generated files
+# ------------------------------
+bin/
+gen/
+out/
 
-# IntelliJ
-*.iml
-.idea/
-misc.xml
-deploymentTargetDropDown.xml
-render.experimental.xml
-
-# Keystore files
+# ------------------------------
+# Signing / keystores
+# ------------------------------
 *.jks
 *.keystore
+*.p12
 
-# Google Services (e.g. APIs or Firebase)
+# ------------------------------
+# NDK
+# ------------------------------
+obj/
+libs/
+
+# ------------------------------
+# Kotlin
+# ------------------------------
+.kotlin/
+
+# ------------------------------
+# Firebase / Google Services
+# (remove if needed in repo)
+# ------------------------------
 google-services.json
+**/google-services.json
 
-# Android Profiling
-*.hprof
+# ------------------------------
+# Secrets / environment
+# ------------------------------
+.env
+.env.*
+
+# ------------------------------
+# Temporary files
+# ------------------------------
+*.tmp
+*.temp
+*.swp
+*~
+
+# ------------------------------
+# Test outputs
+# ------------------------------
+test-results/
